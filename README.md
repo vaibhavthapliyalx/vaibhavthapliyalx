@@ -8,8 +8,6 @@
 
 🎓 BSc Hons Computing Technologies (Software Engineering), Ulster University, 2024.
 
-🛠️ Outside work I build production-grade side projects with strict architecture and full test coverage. Current focus: a multi-tenant restaurant ordering platform SDK (TypeScript, PostgreSQL) covering menus, orders, POS, kitchen flow and phone ordering.
-
 🌱 Deepening my systems and audio engineering: C++, mathematics, physics and digital signal processing from first principles.
 
 🔗 Let's connect and build something that makes a real impact.
